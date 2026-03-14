@@ -1,0 +1,5 @@
+# runtime
+/usr/local/go/src/runtime/proc.go:357:6: runExitHooks redeclared in this block
+	/usr/local/go/src/runtime/exithook.go:41:6: other declaration of runExitHooks
+FAIL	github.com/zed-base/zed-base/internal/ui/views [build failed]
+FAIL
